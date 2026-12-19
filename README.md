@@ -7,10 +7,10 @@ I am a Software Engineering student.
 # # About This Repository
 This repository is created to learn Git and Github from scratch.
 
-# # My Goals 
+## My Goals
 
--Learn Git basics 
--Understand GitHub
--Learn version control
--Practise collabration
--Manage software projects
+- Learn Git basics
+- Understand GitHub
+- Learn version control
+- Practice collaboration
+- Manage software projects
